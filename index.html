@@ -479,6 +479,50 @@ details[open]>summary .sum-chips{display:none}
 
 /* small glass spheres crowd the text on a phone */
 @media(max-width:700px){.bg b{display:none}}
+
+/* ============================================================
+   READABILITY PASS: darker text, slightly larger type,
+   firmer glass behind text. Theme, layout and font unchanged.
+   ============================================================ */
+:root{
+  --ink:#0A0F25;
+  --body:#1B2240;
+  --muted:#3C4566;
+  --accent:#1550B8;
+  --glass:linear-gradient(140deg,rgba(255,255,255,.94),rgba(255,255,255,.82) 55%,rgba(255,255,255,.76));
+}
+@media screen{
+  body{font-size:18px;line-height:1.72}
+  .panel,details.card,.lbody,.thesis{text-shadow:0 1px 0 rgba(255,255,255,.55)}
+  .stitle{font-size:1.02rem;letter-spacing:.15em;margin-bottom:9px}
+  .sline{height:3px;width:64px}
+  .hero .tagline{font-weight:700}
+  .hero .focus{color:var(--body);font-size:1.08em}
+  .hstat b{font-size:1.5rem}
+  .hstat span{font-size:.86rem;color:var(--body)}
+  .statement p{font-size:1.1rem}
+  .sum-title{font-size:1.14rem}
+  .sum-meta,.lbody .meta,.arow .ad{font-size:.97rem}
+  .sum-sum{font-size:1rem}
+  .sum-chips span{font-size:.8rem}
+  .chip{font-size:.9rem;font-weight:700}
+  .pill,.badge,.result span{font-size:.94rem}
+  .thesis h3{font-size:1.42rem}
+  .thesis .sup{font-size:1rem}
+  .sub-h,.sgroup h3{font-size:.92rem}
+  .lbody h3{font-size:1.14rem}
+  .arow h4{font-size:1.08rem}
+  .gal figcaption{font-size:.88rem;color:var(--body)}
+  .cert .ct{font-size:.96rem}
+  .cert .cs{font-size:.87rem}
+  .cert .cy{font-size:.86rem;font-weight:700}
+  .filters button{font-size:.94rem}
+  nav.main a{font-size:.98rem;color:var(--ink)}
+}
+@media screen and (max-width:700px){
+  body{font-size:16.5px}
+  .stitle{font-size:.95rem}
+}
 </style>
 </head>
 
