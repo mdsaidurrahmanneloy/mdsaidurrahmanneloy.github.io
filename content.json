@@ -1,0 +1,953 @@
+{
+  "_HOW_TO_EDIT": "This single file holds every word on your site. Change the text between the \" \" quotes and save. Keep the quotes, colons and commas exactly where they are. No comma after the LAST item in a list. To delete any section, empty its list like this: []",
+  "profile": {
+    "name": "Md. Saidur Rahman Neloy",
+    "tagline": "Electrical & Electronic Engineering",
+    "focus": "Chip design, control systems, and the machine learning that makes both faster to build and easier to trust.",
+    "location": "Mohammadpur, Dhaka-1207, Bangladesh",
+    "photo": "assets/images/profile/profile.jpg",
+    "available": "Final-year B.Sc. student at AUST - open to research and engineering roles from 2027",
+    "stats": [
+      {
+        "n": "4",
+        "label": "Papers — 3 accepted, 1 under review"
+      },
+      {
+        "n": "BDT 348k",
+        "label": "Competitive research funding"
+      },
+      {
+        "n": "9",
+        "label": "Hardware, VLSI and control projects"
+      },
+      {
+        "n": "6",
+        "label": "Leadership and organising roles"
+      }
+    ]
+  },
+  "links": {
+    "email": "mdsaidurrahmanneloy@gmail.com",
+    "phone": "+880 1872 116307",
+    "linkedin": "https://www.linkedin.com/in/mdsaidurrahmanneloy",
+    "github": "https://github.com/mdsaidurrahmanneloy",
+    "scholar": "",
+    "orcid": "",
+    "cv": "assets/documents/cv/CV_Saidur_Rahman_Neloy.pdf"
+  },
+  "about": [
+    "I am a final-year Electrical and Electronic Engineering student at Ahsanullah University of Science and Technology in Dhaka. My work sits where circuits meet computation: taking designs from RTL through to GDSII, closing control loops on real hardware, and using machine learning to make both of those faster to design and easier to trust.",
+    "Right now I am a CREST 2027 Research Fellow with Silicon River Bangladesh, applying deep reinforcement learning to thermal-aware macro placement in 3D ICs. Before that I was Principal Investigator on an AUST Student Research Grant, where I led a four-member team building a low-cost ESP32-based respiratory support device with PID pressure control and anomaly detection.",
+    "Three of my conference papers were accepted in 2026, across biomedical instrumentation, plasmonic biosensing and reactor control. My longer-term aim is a PhD and a research career in semiconductors, photonics and AI-assisted hardware design."
+  ],
+  "research_interests": [
+    "VLSI and Analog IC Design",
+    "RTL-to-GDSII Physical Design",
+    "Deep Reinforcement Learning for EDA",
+    "3D-IC Thermal-Aware Placement",
+    "Plasmonic and SPR Biosensors",
+    "Machine Learning Surrogate Models",
+    "Embedded Control and PID Systems",
+    "Biomedical Signal Processing",
+    "Robotics and Automation"
+  ],
+  "publications": [
+    {
+      "title": "Explainable Machine Learning and Monte Carlo Robustness Analysis of a Multilayer SPR Biosensor for CEA-Based Cancer Detection",
+      "type": "Journal Manuscript",
+      "venue": "",
+      "year": "2026",
+      "status": "Under Review",
+      "note": "",
+      "summary": "A journal-length treatment of the multilayer surface plasmon resonance transducer for carcinoembryonic antigen detection. The study goes past a single optimised design point in two directions: explainable machine learning is used to attribute sensing performance to the individual layer parameters rather than treating the stack as a black box, and a Monte Carlo analysis tests how far that performance survives realistic fabrication tolerance on those same layers.",
+      "objectives": [
+        "Model a multilayer SPR stack for label-free CEA detection and characterise its angular response.",
+        "Use explainable machine learning to show which layer parameters drive sensitivity, and by how much.",
+        "Quantify robustness to fabrication tolerance through Monte Carlo sampling of the layer thicknesses."
+      ],
+      "document": "",
+      "link": "",
+      "images": []
+    },
+    {
+      "title": "Closed-Loop Oxygen Titration for Low-Resource Wards: Design and Bench Validation of a Low-Cost ESP32-Based System",
+      "type": "Conference Paper",
+      "venue": "IEEE PEEIACON 2026",
+      "year": "2026",
+      "status": "Accepted",
+      "note": "Paper ID 371 - first author",
+      "summary": "Manual titration of supplemental oxygen leaves patients outside their target SpO2 band for long stretches, and the automated systems that fix this are built into ventilators costing more than a district hospital's whole equipment budget. This paper builds a closed-loop titrator that retrofits to the standalone cylinder regulators those wards actually use. A MAX30102 pulse oximeter and an OCS-3F oxygen sensor feed an ESP32, which drives an MG996R servo on a pinch valve and raises alarms on an OLED. On the bench, delivered flow tracks servo angle linearly at about 0.118 L/min per degree, and the loop brings a simulated patient up to the 94% SpO2 target and holds it there.",
+      "document": "assets/documents/research-papers/Closed-Loop-Oxygen-Titration-PEEIACON-2026.pdf",
+      "link": "",
+      "images": [
+        {
+          "src": "assets/research/oxygen-titration/system-architecture.png",
+          "caption": "System architecture: MAX30102 and OCS-3F sensing into an ESP32 driving a servo pinch valve"
+        },
+        {
+          "src": "assets/research/oxygen-titration/bench-setup.jpg",
+          "caption": "Bench setup with cylinder regulator, flowmeter and humidifier"
+        },
+        {
+          "src": "assets/research/oxygen-titration/servo-flow-calibration.png",
+          "caption": "Delivered flow against servo angle, linear over the working range"
+        },
+        {
+          "src": "assets/research/oxygen-titration/spo2-tracking.png",
+          "caption": "Closed-loop SpO2 tracking to the 94% target with commanded flow"
+        }
+      ]
+    },
+    {
+      "title": "Brute Force Algorithm Assisted Design and Explainable Analysis of a High Sensitivity Plasmonic Biosensor for CEA Sensing",
+      "type": "Conference Paper",
+      "venue": "IEEE ICECE 2026",
+      "year": "2026",
+      "status": "Accepted",
+      "note": "",
+      "summary": "An angular surface plasmon resonance biosensor for carcinoembryonic antigen, built on an S-FPL53 prism with an Al2O3/Cu/Ni/ZnS multilayer in the Kretschmann geometry and modelled with the transfer matrix method at 633 nm. Rather than tuning the four coupled layer thicknesses by hand, the design is fixed by an exhaustive search over 37,422 thickness combinations, maximising sensitivity subject to a resolvable dip and a figure of merit floor. The search settles on 18 nm Al2O3, 42 nm Cu, 2 nm Ni and 4 nm ZnS, giving angular sensitivity that rises from 315.13 to 464.48 deg/RIU across the index series, a figure of merit up to 134.5 per RIU and a 2.31 degree resonance width.",
+      "document": "assets/documents/research-papers/Brute-Force-Plasmonic-Biosensor-CEA-ICECE-2026.pdf",
+      "link": "",
+      "images": [
+        {
+          "src": "assets/research/spr-biosensor/layer-stack.png",
+          "caption": "Kretschmann layer stack on the S-FPL53 prism with the optimised thicknesses"
+        },
+        {
+          "src": "assets/research/spr-biosensor/reflectance-curves.png",
+          "caption": "Reflectance dip red-shifting with CEA concentration"
+        },
+        {
+          "src": "assets/research/spr-biosensor/field-distribution.png",
+          "caption": "Electric field distribution through the layer stack"
+        },
+        {
+          "src": "assets/research/spr-biosensor/prism-comparison.png",
+          "caption": "Angular sensitivity across candidate prism materials"
+        }
+      ]
+    },
+    {
+      "title": "Machine-Learning Approximation of Adaptive Fuzzy-PID Gain Surfaces for Pressurized Water Reactor Power Control",
+      "type": "Conference Paper",
+      "venue": "IEEE ICECE 2026",
+      "year": "2026",
+      "status": "Accepted",
+      "note": "Co-authored with Prof. Dr. Pran Kanai Saha",
+      "summary": "A pressurized water reactor that follows grid demand changes its dynamics with power, so one fixed PID gain set cannot hold response quality across the range. An adaptive Mamdani fuzzy tuner fixes that by varying the gains with tracking error and its filtered rate of change, but it has to evaluate and defuzzify 81 rules every control step and needs a run-time fuzzy toolbox that is awkward on embedded hardware. This work replaces the online inference with a small regression model that reproduces the same gain surfaces far more cheaply, and asks which kind of regression does it best. The method runs in five stages over five identified reactor models, a fixed-gain PID baseline, a validated 81-rule fuzzy teacher, a dense sampling of that teacher giving 3,969 gain samples across error, filtered error rate and power, and four candidate regressors.",
+      "document": "assets/documents/research-papers/ML-Approximation-Adaptive-Fuzzy-PID-PWR-ICECE-2026.pdf",
+      "link": "",
+      "images": [
+        {
+          "src": "assets/research/adaptive-pid/simulink-model.png",
+          "caption": "Simulink model of the reactor power loop with the fuzzy gain scheduler"
+        },
+        {
+          "src": "assets/research/adaptive-pid/kp-gain-surface.png",
+          "caption": "Kp gain surface over error and filtered error rate"
+        },
+        {
+          "src": "assets/research/adaptive-pid/ki-gain-surface.png",
+          "caption": "Ki gain surface, peaked near the set point"
+        },
+        {
+          "src": "assets/research/adaptive-pid/kd-gain-surface.png",
+          "caption": "Kd gain surface"
+        },
+        {
+          "src": "assets/research/adaptive-pid/step-response.png",
+          "caption": "Closed-loop step response with a mid-run disturbance"
+        }
+      ]
+    }
+  ],
+  "thesis": {
+    "title": "Machine-Learning-Based Adaptive PID Controller for a PWR Nuclear Power Plant Position Control System",
+    "label": "Undergraduate Thesis",
+    "year": "2026",
+    "supervisor": "Prof. Dr. Pran Kanai Saha",
+    "supervisor_role": "Professor, Department of Electrical and Electronic Engineering (EEE), AUST",
+    "summary": "Fixed-gain PID control compromises twice over in a pressurized water reactor loop. Within a single transient, gains large enough for a brisk rise far from the set point are too aggressive close to it. Across operating points, a set tuned at one power level is mistuned at another. The thesis replaces that fixed gain set with a gain surface that depends on the operating condition, and then replaces the expensive rule-based machinery that produces the surface with a learned model cheap enough to run on embedded hardware.",
+    "problem": "A PID controller with one fixed gain set cannot hold the same response quality across a reactor's operating range, because the plant dynamics change with power. Fuzzy gain scheduling supplies the needed dependence on operating condition, but evaluating and defuzzifying a full rule base at every control step is costly and needs a run-time fuzzy toolbox.",
+    "objectives": [
+      "Model the plant and establish a fixed-gain PID baseline for comparison.",
+      "Build and validate an adaptive Mamdani fuzzy tuner that schedules the gains on tracking error and its filtered rate of change.",
+      "Sample the fuzzy tuner densely to obtain the gain surfaces it implies.",
+      "Train regression models that reproduce those surfaces, and compare them on accuracy against the fuzzy teacher.",
+      "Assess whether the learned controller matches fuzzy performance at a cost that suits embedded deployment."
+    ],
+    "methodology": [
+      "Plant and controller modelled in MATLAB and Simulink, with the scheduler sitting inside the closed loop.",
+      "Mamdani fuzzy inference over tracking error and filtered error rate, producing Kp, Ki and Kd.",
+      "Dense sampling of the fuzzy teacher across error, filtered error rate and power level to build the training set.",
+      "Regression models fitted to the sampled gain surfaces and evaluated against the teacher across operating points."
+    ],
+    "related_publication": "Machine-Learning Approximation of Adaptive Fuzzy-PID Gain Surfaces for Pressurized Water Reactor Power Control, IEEE ICECE 2026",
+    "document": "assets/documents/research-papers/ML-Approximation-Adaptive-Fuzzy-PID-PWR-ICECE-2026.pdf",
+    "images": [
+      {
+        "src": "assets/research/adaptive-pid/conventional-pid-simulink-model.png",
+        "caption": "Conventional fixed-gain PID loop, used as the baseline"
+      },
+      {
+        "src": "assets/research/adaptive-pid/fuzzy-pid-simulink-model.png",
+        "caption": "Simulink model of the adaptive fuzzy PID controlled PWR, with step and sine disturbances"
+      },
+      {
+        "src": "assets/research/adaptive-pid/mamdani-fis-architecture.png",
+        "caption": "Mamdani FIS of the fuzzy PID tuner: error and error rate in, Kp, Ki and Kd out"
+      },
+      {
+        "src": "assets/research/adaptive-pid/kp-gain-surface.png",
+        "caption": "Kp surface: a bowl in error and filtered error rate"
+      },
+      {
+        "src": "assets/research/adaptive-pid/ki-gain-surface.png",
+        "caption": "Ki surface: a central peak near the set point"
+      },
+      {
+        "src": "assets/research/adaptive-pid/kd-gain-surface.png",
+        "caption": "Kd surface: a shallow bowl"
+      },
+      {
+        "src": "assets/research/adaptive-pid/step-response.png",
+        "caption": "Step response with a disturbance injected mid-run"
+      }
+    ]
+  },
+  "grants": [
+    {
+      "role": "Research Fellow",
+      "program": "CREST 2027, Silicon River Bangladesh",
+      "project": "Deep Reinforcement Learning for Thermal-Aware Macro Placement in 3D-ICs",
+      "amount": "BDT 200,000",
+      "period": "2026 - Present",
+      "logo": "",
+      "points": [
+        "Applying deep reinforcement learning to thermal constraints in 3D integrated circuit placement, supervised by Dr. Samee Azad.",
+        "Industry partners: GlobalFoundries, Synopsys and Neural Semiconductor Limited.",
+        "Selected as an undergraduate research fellow in the CREST 2027 cohort."
+      ],
+      "images": [
+        {
+          "src": "assets/images/events/silicon-river-next-2026.jpg",
+          "caption": "Silicon River NEXT 2026, where the CREST fellowship cohort was announced"
+        }
+      ]
+    },
+    {
+      "role": "Principal Investigator",
+      "program": "AUST Student Research Grant (ASRG), Research and Publication Office",
+      "project": "Low-Cost ESP32-Based BiPAP Respiratory Device",
+      "amount": "BDT 148,451",
+      "period": "Oct 2025 - Sep 2026",
+      "logo": "",
+      "points": [
+        "Sole awardee among 50+ competing teams in the first round of the grant.",
+        "Built a low-cost respiratory support device with PID pressure control, machine-learning anomaly detection and an IoT dashboard.",
+        "Led a four-member team over twelve months and managed procurement, fabrication and publication budgets."
+      ],
+      "images": []
+    }
+  ],
+  "education": [
+    {
+      "institution": "Ahsanullah University of Science and Technology (AUST)",
+      "degree": "B.Sc. in Electrical and Electronic Engineering",
+      "period": "Nov 2022 - Present",
+      "place": "Dhaka, Bangladesh",
+      "result": "CGPA 3.42 / 4.00",
+      "result_extra": "Latest Year CGPA: 3.91",
+      "logo": "assets/logos/institutions/aust.png"
+    },
+    {
+      "institution": "Dhaka Residential Model College",
+      "degree": "Higher Secondary Certificate",
+      "period": "Dec 2021",
+      "place": "Dhaka, Bangladesh",
+      "result": "GPA 5.00 / 5.00",
+      "result_extra": "",
+      "logo": "assets/logos/institutions/drmc.png"
+    },
+    {
+      "institution": "Dhaka Residential Model College",
+      "degree": "Secondary School Certificate",
+      "period": "Apr 2019",
+      "place": "Dhaka, Bangladesh",
+      "result": "GPA 5.00 / 5.00",
+      "result_extra": "",
+      "logo": "assets/logos/institutions/drmc.png"
+    }
+  ],
+  "experience": [
+    {
+      "org": "Neural Semiconductor Limited",
+      "role": "Industrial Attachment (7 days), via IEEE AUST Student Branch",
+      "period": "2026",
+      "place": "Dhaka, Bangladesh",
+      "logo": "assets/logos/organizations/neural-semiconductor.png",
+      "points": [
+        "Worked through the commercial semiconductor flow end to end: analog design, RTL design and verification, physical design (place and route), and RF design."
+      ],
+      "images": [
+        {
+          "src": "assets/images/experience/neural-semiconductor-attachment.jpg",
+          "caption": "Seven-day industrial attachment cohort at Neural Semiconductor Limited"
+        }
+      ]
+    },
+    {
+      "org": "Banglay Robotics",
+      "role": "Marketing and Outreach Intern",
+      "period": "Nov 2025 - Feb 2026",
+      "place": "Dhaka, Bangladesh",
+      "logo": "assets/logos/organizations/banglay-robotics.jpg",
+      "points": [
+        "Ran outreach campaigns and wrote technical content for 10+ robotics education programmes, putting engineering material into plain language.",
+        "Coordinated 15+ partner institutions and produced campaign visuals and video in-house."
+      ],
+      "images": []
+    },
+    {
+      "org": "PRAN-RFL Proton Mobile Manufacturing Plant, RFL Electronics Ltd.",
+      "role": "Industrial Attachment",
+      "period": "27 June 2026",
+      "place": "Ghorashal, Narsingdi, Bangladesh",
+      "logo": "assets/logos/organizations/proton-mobile.png",
+      "points": [
+        "Toured the mobile handset manufacturing line, organised by the Department of EEE, AUST and the IEEE Electron Device Society AUST Student Branch Chapter."
+      ],
+      "images": [
+        {
+          "src": "assets/images/experience/proton-mobile-industrial-attachment.jpg",
+          "caption": "Industrial attachment at the Proton Mobile manufacturing plant, Ghorashal"
+        }
+      ]
+    },
+    {
+      "org": "Ulterior Engineering",
+      "role": "Workshop at Industrial R&D Lab",
+      "period": "18 May 2024",
+      "place": "Dhaka, Bangladesh",
+      "logo": "assets/logos/organizations/ulterior-engineering.png",
+      "points": [
+        "Full-day workshop on industrial automation technology and careers in the automation industry from a Bangladesh perspective, organised by the Department of EEE, AUST and the IEEE AUST Student Branch."
+      ],
+      "images": [
+        {
+          "src": "assets/images/experience/ulterior-industrial-rd-workshop.jpg",
+          "caption": "Workshop at the Ulterior Engineering industrial R&D lab"
+        }
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "title": "RTL-to-GDSII Implementation of an I2C Controller and a RISC-V Core",
+      "period": "2026",
+      "tags": [
+        "Cadence Genus",
+        "Cadence Innovus",
+        "GPDK 45nm",
+        "Verilog",
+        "ModelSim"
+      ],
+      "points": [
+        "Took a Wishbone I2C controller based on the open-source freecores/OpenCores core from synthesizable Verilog through to a routed, filled and verified layout, keeping its layered control structure: a byte-level state machine issuing commands to a bit-level state machine, plus slave-mode logic, a bus-stall watchdog and a 16-bit transfer counter.",
+        "Verified the RTL in ModelSim against a behavioural slave model, which exposed and fixed a reset bug in the byte-level state machine.",
+        "Synthesised to 1,003 standard cells in Cadence Genus 19.1, then placed, clock-tree synthesised, routed and filled in Innovus 19.1. The final layout is DRC-clean and setup timing was met after every optimisation step, with a final worst slack of +0.171 ns.",
+        "Also took the DarkRISCV core through the same flow on GPDK 45 nm, reporting timing, area and power closure."
+      ],
+      "document": "assets/documents/project-reports/RTL-to-GDSII-Wishbone-I2C-Controller-EEE4232.pdf",
+      "images": [
+        {
+          "src": "assets/projects/vlsi/i2c-innovus-layout.png",
+          "caption": "Routed layout of the I2C controller in Cadence Innovus"
+        },
+        {
+          "src": "assets/projects/vlsi/i2c-modelsim-simulation.png",
+          "caption": "ModelSim verification against a behavioural slave model"
+        }
+      ],
+      "summary": "A Wishbone I2C controller and the DarkRISCV core taken from Verilog to a DRC-clean, timing-closed 45 nm layout.",
+      "cover": "assets/projects/vlsi/i2c-innovus-layout.png"
+    },
+    {
+      "title": "CanSat - Can-Sized Satellite Prototype",
+      "period": "Ongoing",
+      "tags": [
+        "Telemetry",
+        "Sensor Fusion",
+        "Embedded",
+        "ESP32"
+      ],
+      "points": [
+        "Started the project and co-led a six-member team, owning sensor integration, data acquisition and telemetry.",
+        "Built and bench-tested separate transmitter and receiver boards, with GPS and environmental sensing on the payload side and a ground station on the receive side.",
+        "Modelled the can-form enclosure in CAD ahead of fabrication.",
+        "Competing at the International CanSat Competition, September 2026."
+      ],
+      "document": "",
+      "images": [
+        {
+          "src": "assets/projects/cansat/transmitter.jpg",
+          "caption": "Transmitter prototype with GPS and sensor modules"
+        },
+        {
+          "src": "assets/projects/cansat/receiver.jpg",
+          "caption": "Ground-station receiver on the lab trainer"
+        },
+        {
+          "src": "assets/projects/cansat/enclosure-3d-model.png",
+          "caption": "CAD model of the can-form enclosure"
+        }
+      ],
+      "summary": "Can-sized satellite with GPS and environmental sensing on the payload and a matching ground station. Competing internationally in September 2026.",
+      "cover": "assets/projects/cansat/transmitter.jpg"
+    },
+    {
+      "title": "12 V to 3.3 V Buck Converter, 2-Layer PCB",
+      "period": "2026",
+      "tags": [
+        "PCB Layout",
+        "Switching Regulator",
+        "Schematic Capture"
+      ],
+      "points": [
+        "Designed a step-down switching regulator taking 12 V to a regulated 3.3 V rail, with soft-start, enable and a resistive feedback divider setting the output.",
+        "Captured the schematic around an 8-pin controller with a 39 uH inductor, catch diode and staged input and output capacitance.",
+        "Laid the design out as a two-layer board with the switching node kept tight and the input and output terminals brought to the board edges."
+      ],
+      "document": "",
+      "images": [
+        {
+          "src": "assets/projects/pcb-design/buck-converter-schematic.png",
+          "caption": "Buck converter schematic, 12 V input to 3.3 V output"
+        },
+        {
+          "src": "assets/projects/pcb-design/pcb-layout-top.png",
+          "caption": "Top layer: controller, feedback network and passives"
+        },
+        {
+          "src": "assets/projects/pcb-design/pcb-layout-bottom.png",
+          "caption": "Bottom layer: inductor, input capacitor and catch diode"
+        }
+      ],
+      "summary": "A step-down switching regulator with soft-start and enable, carried from schematic capture to a routed two-layer board.",
+      "cover": "assets/projects/pcb-design/pcb-layout-top.png"
+    },
+    {
+      "title": "Self-Balancing Robot with PID Control",
+      "period": "Sep 2025",
+      "tags": [
+        "PID",
+        "MPU6050",
+        "Arduino Nano",
+        "Bluetooth",
+        "Control Systems"
+      ],
+      "points": [
+        "Two-wheeled balancing platform running on MPU6050 inertial feedback with a tuned PID loop, driving 12 V motors through a TB6612FNG driver from an Arduino Nano on a 3S LiPo pack.",
+        "Iterated on gain selection to cut oscillation amplitude and settling time.",
+        "My share of the five-person build was the wireless link: the Bluetooth protocol, the mobile control app and overall system integration."
+      ],
+      "document": "assets/documents/project-reports/Self-Balancing-Robot-PID-EEE3210.pdf",
+      "images": [
+        {
+          "src": "assets/projects/robotics/self-balancing-robot.jpg",
+          "caption": "The balancing platform under test"
+        },
+        {
+          "src": "assets/projects/robotics/system-block-diagram.png",
+          "caption": "System block diagram: IMU, controller, motor driver and power"
+        },
+        {
+          "src": "assets/projects/robotics/bluetooth-control-app.png",
+          "caption": "Bluetooth terminal used to drive the robot"
+        },
+        {
+          "src": "assets/projects/robotics/self-balancing-robot-side.jpg",
+          "caption": "Side view of the two-wheeled chassis"
+        }
+      ],
+      "summary": "Two-wheeled platform balanced by a tuned PID loop on MPU6050 feedback. I built the Bluetooth link, the control app and the integration.",
+      "cover": "assets/projects/robotics/self-balancing-robot.jpg"
+    },
+    {
+      "title": "Low-Power Flip-Flop Comparison in 45 nm CMOS",
+      "period": "2025",
+      "tags": [
+        "Cadence Virtuoso",
+        "GPDK 45nm",
+        "Low Power",
+        "DRC/LVS"
+      ],
+      "points": [
+        "Compared four D flip-flop topologies in Cadence Virtuoso on the GPDK 45 nm library at VDD = 1.0 V: a transmission-gate flip-flop, an SR-latch-based flip-flop, a static contention-free single-phase-clocked flip-flop, and a proposed low-complexity low-power design.",
+        "Took each design through schematic capture, functional simulation, physical layout, DRC and LVS.",
+        "Measured critical path delay, average power, power-delay product, energy-delay product and cell area. The proposed 17-transistor flip-flop drew 41.05 nW at 12.5% switching activity with a 100 ps critical path."
+      ],
+      "document": "assets/documents/project-reports/Low-Power-Flip-Flop-45nm-CMOS-EEE4134.pdf",
+      "images": [
+        {
+          "src": "assets/projects/vlsi/flip-flop-layout.png",
+          "caption": "Flip-flop cell layout in Cadence Virtuoso"
+        }
+      ],
+      "summary": "Four D flip-flop topologies drawn, laid out and measured on power, delay and area. The proposed 17-transistor cell drew 41.05 nW.",
+      "cover": "assets/projects/vlsi/flip-flop-layout.png"
+    },
+    {
+      "title": "PPG Signal Generator and Spectral Estimation Study",
+      "period": "2025 - 2026",
+      "tags": [
+        "MATLAB",
+        "DSP",
+        "Discrete DAC",
+        "Proteus",
+        "Analog Design"
+      ],
+      "points": [
+        "Built a discrete signal generator that turns a 5-bit digital sequence into an analog waveform resembling a photoplethysmography trace, using logic-family transistor switches, an R-2R ladder DAC and a uA741 output stage with a selectable full-scale reference.",
+        "Drove the bit pattern from an ATMEGA328P and verified the reconstructed waveform on a virtual oscilloscope in Proteus.",
+        "Benchmarked AR Burg, Yule-Walker and Levinson-Durbin methods for frequency estimation in MATLAB."
+      ],
+      "document": "assets/documents/project-reports/PPG-Signal-Generator-EEE4138.pdf",
+      "images": [
+        {
+          "src": "assets/projects/biomedical/ppg-generator-circuit.png",
+          "caption": "R-2R ladder DAC and op-amp output stage"
+        },
+        {
+          "src": "assets/projects/biomedical/ppg-output-waveform.png",
+          "caption": "Reconstructed PPG-like waveform on the virtual oscilloscope"
+        }
+      ],
+      "summary": "An R-2R ladder DAC that synthesises a photoplethysmography trace, plus a MATLAB benchmark of three spectral estimators.",
+      "cover": "assets/projects/biomedical/ppg-output-waveform.png"
+    },
+    {
+      "title": "Automated Soil-Moisture Irrigation System",
+      "period": "2024 - 2025",
+      "tags": [
+        "ESP32",
+        "Relay Control",
+        "Threshold Logic",
+        "LCD"
+      ],
+      "points": [
+        "Capacitive soil-moisture sensing driving a relay-switched pump, so the system waters only when the reading crosses a dry threshold.",
+        "Live moisture percentage and status shown on a 16x2 LCD, with indicator LEDs for the dry, watering and satisfied states."
+      ],
+      "document": "",
+      "images": [
+        {
+          "src": "assets/projects/embedded-systems/soil-moisture-irrigation.jpg",
+          "caption": "Bench build showing a critical-dry reading on the LCD"
+        }
+      ],
+      "summary": "Capacitive soil sensing driving a relay-switched pump, watering only once the reading crosses a dry threshold.",
+      "cover": "assets/projects/embedded-systems/soil-moisture-irrigation.jpg"
+    },
+    {
+      "title": "IoT Weather Station and Line-Following Robot",
+      "period": "2024 - 2025",
+      "tags": [
+        "Arduino",
+        "ESP32",
+        "IoT",
+        "IR Sensor Array"
+      ],
+      "points": [
+        "Two embedded builds on Arduino and ESP32 using threshold logic and wireless logging.",
+        "Led the IR-array line-following robot build, tuning sensor thresholds and the steering response."
+      ],
+      "document": "",
+      "images": [],
+      "summary": "Two first-year embedded builds. I led the IR-array line follower and tuned its thresholds and steering response."
+    },
+    {
+      "title": "ARC 2.0 Project Showcase - Team NODEX",
+      "period": "2025",
+      "tags": [
+        "Project Showcase",
+        "Embedded",
+        "Team Build"
+      ],
+      "points": [
+        "Showcased a team build with the AUST Robotics Club at the ARC 2.0 project showcase."
+      ],
+      "document": "",
+      "images": [
+        {
+          "src": "assets/projects/robotics/arc-2-0-project-showcase.jpg",
+          "caption": "Team NODEX at the ARC 2.0 project showcase"
+        }
+      ],
+      "summary": "Team NODEX's build, shown at the AUST Robotics Club project showcase.",
+      "cover": "assets/projects/robotics/arc-2-0-project-showcase.jpg"
+    }
+  ],
+  "skills": [
+    {
+      "group": "VLSI and IC Design",
+      "items": [
+        "Cadence Virtuoso (GPDK 45nm)",
+        "Cadence Genus",
+        "Cadence Innovus",
+        "RTL to GDSII",
+        "ModelSim",
+        "Quartus Prime",
+        "Low-Power Digital Design"
+      ]
+    },
+    {
+      "group": "Programming and HDL",
+      "items": [
+        "Python",
+        "C++",
+        "Verilog",
+        "MATLAB",
+        "HTML"
+      ]
+    },
+    {
+      "group": "Modelling and Simulation",
+      "items": [
+        "MATLAB",
+        "Simulink",
+        "Spectral Estimation",
+        "Control-Loop Modelling",
+        "Transfer Matrix Method"
+      ]
+    },
+    {
+      "group": "Embedded Systems",
+      "items": [
+        "ESP32",
+        "Arduino",
+        "Sensor Integration and Calibration",
+        "Data Acquisition",
+        "Telemetry",
+        "Wi-Fi and Bluetooth",
+        "IoT Dashboards"
+      ]
+    },
+    {
+      "group": "Circuit Design and PCB",
+      "items": [
+        "OrCAD PSpice",
+        "Proteus",
+        "DipTrace",
+        "AutoCAD 2D",
+        "Schematic Capture",
+        "PCB Layout"
+      ]
+    },
+    {
+      "group": "Robotics and Control",
+      "items": [
+        "PID Control Design",
+        "Closed-Loop Control",
+        "IMU and Sensor Feedback",
+        "Motor and Relay Actuation"
+      ]
+    },
+    {
+      "group": "Design and Documentation",
+      "items": [
+        "LaTeX",
+        "Adobe Illustrator",
+        "Photoshop",
+        "CapCut",
+        "MS Office",
+        "Google Workspace"
+      ]
+    }
+  ],
+  "leadership": [
+    {
+      "org": "Silicon River Student Branch (SRSB)",
+      "role": "Campus Lead, representing AUST",
+      "period": "2026 - Present",
+      "logo": "",
+      "points": [
+        "Represent AUST for SRSB, building the campus student community and collaboration opportunities beyond coursework."
+      ],
+      "images": []
+    },
+    {
+      "org": "IEEE Electron Device Society, AUST Student Branch Chapter",
+      "role": "Chairperson (2026 - Present); Secretary (2025 - 26); Founding Program Coordinator (2024 - 25)",
+      "period": "Feb 2024 - Present",
+      "logo": "assets/logos/organizations/ieee-eds-aust-sbc.jpg",
+      "points": [
+        "Co-founded the chapter and moved through three leadership positions to Chairperson.",
+        "Helped organise 20+ seminars and webinars with national and international speakers, and kept IEEE-compliant records."
+      ],
+      "images": [
+        {
+          "src": "assets/images/events/ieee-eds-executive-committee-2026.jpg",
+          "caption": "Executive Committee 2026, IEEE EDS AUST Student Branch Chapter"
+        }
+      ]
+    },
+    {
+      "org": "AUST Innovation and Design Club (AUSTIDC)",
+      "role": "Joint Secretary (2026 - Present); Executive (2025 - 26); Sub-Executive (2024 - 25)",
+      "period": "Jun 2024 - Present",
+      "logo": "assets/logos/organizations/aust-idc.png",
+      "points": [
+        "Supported 20+ seminars and workshops on career development and technical skills, working with 30+ partner organisations."
+      ],
+      "images": []
+    },
+    {
+      "org": "Oscillon: Rippling Innovation, Resonating Minds - IEEE AUST Student Branch",
+      "role": "Head of Technical Team",
+      "period": "2025",
+      "logo": "assets/logos/organizations/oscillon.jpg",
+      "points": [
+        "Ran technical operations for a two-day national festival with 1,000+ participants across programming, robotics and marketing segments."
+      ],
+      "images": []
+    },
+    {
+      "org": "MindSparks, AUST Innovation and Design Club",
+      "role": "Organiser",
+      "period": "2023, 2024, 2026",
+      "logo": "assets/logos/organizations/aust-idc.png",
+      "points": [
+        "Ran Robo Soccer with 50+ teams and a gaming segment new to AUST that drew 150+ participants; coordinated a 40+ project showcase."
+      ],
+      "images": [
+        {
+          "src": "assets/images/events/mindsparks-23.jpg",
+          "caption": "MINDSPARKS 23 grand prize giving ceremony"
+        },
+        {
+          "src": "assets/images/events/mindsparks-24.jpg",
+          "caption": "MINDSPARKS 24 prize giving and closing ceremony"
+        }
+      ]
+    },
+    {
+      "org": "VLSITHON 2.0, Ulkasemi and IEEE AUST Student Branch",
+      "role": "Volunteer",
+      "period": "2024",
+      "logo": "assets/logos/organizations/ieee-aust-student-branch.png",
+      "points": [
+        "Volunteered on VLSITHON 2.0, a national analog and RTL design competition run with Ulkasemi."
+      ],
+      "images": [
+        {
+          "src": "assets/images/events/vlsithon-2-0.jpg",
+          "caption": "VLSITHON 2.0 prize giving ceremony"
+        }
+      ]
+    }
+  ],
+  "awards": [
+    {
+      "title": "CREST 2027 Research Fellowship",
+      "detail": "Silicon River Bangladesh - BDT 200,000",
+      "year": "2026"
+    },
+    {
+      "title": "AUST Student Research Grant",
+      "detail": "Sole awardee among 50+ teams - BDT 148,451",
+      "year": "2025"
+    },
+    {
+      "title": "Top 5 Team, Robotics Bootcamp 101",
+      "detail": "AUST Robotics Club",
+      "year": "2025"
+    },
+    {
+      "title": "Second Runner-Up, DRMC Science Carnival",
+      "detail": "Tilapia Skin for Burn Wound Dressing",
+      "year": "2018"
+    },
+    {
+      "title": "First Runner-Up, Art & Photography Fiesta",
+      "detail": "Dream Photography and Art Factory",
+      "year": "2018"
+    }
+  ],
+  "extras": [
+    {
+      "label": "Certification",
+      "value": "PCB Design, NAS Tech (Aug 2026)"
+    },
+    {
+      "label": "Membership",
+      "value": "IEEE Student Member (Dec 2023 - Present)"
+    },
+    {
+      "label": "Industrial Visits",
+      "value": "Energypac Industrial Park (2024); PRAN-RFL Proton Mobile Plant (2026)"
+    },
+    {
+      "label": "Conferences",
+      "value": "IEEE PEEIACON 2026, AUST, Dhaka (06-07 August 2026)"
+    },
+    {
+      "label": "Languages",
+      "value": "Bengali (native), English (professional)"
+    }
+  ],
+  "_CERTIFICATES_NOTE": "Each certificate shows as a thumbnail that opens full-size when clicked, and the gallery can be filtered by category. Image files live in assets/certificates/. To add one: drop the image in that folder, copy a block below, and point img at the filename. To remove one, delete its block (mind the commas). If an image file is missing, the site quietly hides that tile instead of showing a broken thumbnail.",
+  "certificates": [
+    {
+      "title": "Principal Investigator, Student Research Grant (ASRG)",
+      "issuer": "AUST Research & Publication Office",
+      "year": "2025",
+      "category": "Research Grants and Fellowships",
+      "img": "assets/certificates/2025_ASRG_Research_Grant_PI.jpg"
+    },
+    {
+      "title": "Paper Presentation - Closed-Loop Oxygen Titration",
+      "issuer": "IEEE PEEIACON 2026",
+      "year": "2026",
+      "category": "Conference Participation",
+      "img": "assets/certificates/2026_IEEE_PEEIACON_Paper_Presentation.jpg"
+    },
+    {
+      "title": "Industrial Attachment Program",
+      "issuer": "Neural Semiconductor Limited",
+      "year": "2026",
+      "category": "Industrial Attachments",
+      "img": "assets/certificates/2026_Neural_Semiconductor_Attachment.jpg"
+    },
+    {
+      "title": "Industrial Visit, RFL Proton Mobile Plant",
+      "issuer": "IEEE EDS AUST Student Branch Chapter",
+      "year": "2026",
+      "category": "Industrial Attachments",
+      "img": "assets/certificates/2026_Industrial_Visit_RFL_Proton.jpg"
+    },
+    {
+      "title": "Industrial Visit, Energypac Industrial Park",
+      "issuer": "IEEE AUST Student Branch",
+      "year": "2024",
+      "category": "Industrial Attachments",
+      "img": "assets/certificates/2024_Industrial_Visit_Energypac.jpg"
+    },
+    {
+      "title": "Chairperson, IEEE Electron Device Society AUST SBC",
+      "issuer": "IEEE EDS AUST Student Branch Chapter",
+      "year": "2026",
+      "category": "Organizational Recognition",
+      "img": "assets/certificates/2026_IEEE_EDS_AUST_SBC_Chairperson.jpg"
+    },
+    {
+      "title": "Secretary, IEEE Electron Device Society AUST SBC",
+      "issuer": "IEEE EDS AUST Student Branch Chapter",
+      "year": "2025",
+      "category": "Organizational Recognition",
+      "img": "assets/certificates/2025_IEEE_EDS_AUST_SBC_Secretary.jpg"
+    },
+    {
+      "title": "Program Coordinator, IEEE Electron Device Society AUST SB",
+      "issuer": "IEEE EDS AUST Student Branch",
+      "year": "2024",
+      "category": "Organizational Recognition",
+      "img": "assets/certificates/2024_IEEE_EDS_AUST_SB_Program_Coordinator.jpg"
+    },
+    {
+      "title": "Joint Secretary, AUST Innovation and Design Club",
+      "issuer": "AUST Innovation & Design Club",
+      "year": "2025",
+      "category": "Organizational Recognition",
+      "img": "assets/certificates/2025_AUSTIDC_Joint_Secretary.jpg"
+    },
+    {
+      "title": "Campus Lead, Silicon River Student Branch",
+      "issuer": "Silicon River Student Branch",
+      "year": "2026",
+      "category": "Organizational Recognition",
+      "img": "assets/certificates/2026_SRSB_Campus_Lead.jpg"
+    },
+    {
+      "title": "Top Team, Robotics Bootcamp 101",
+      "issuer": "AUST Robotics Club",
+      "year": "2025",
+      "category": "Competition Achievements",
+      "img": "assets/certificates/2025_Robotics_Bootcamp_101_Top_Team.jpg"
+    },
+    {
+      "title": "First Runner-Up, Art & Photography Fiesta",
+      "issuer": "Dream Photography and Art Factory",
+      "year": "2018",
+      "category": "Competition Achievements",
+      "img": "assets/certificates/2018_Art_Photography_Fiesta_First_Runner_Up.jpg"
+    },
+    {
+      "title": "Robotics Bootcamp 101 - Completion",
+      "issuer": "AUST Robotics Club",
+      "year": "2024",
+      "category": "Workshops and Training",
+      "img": "assets/certificates/2024_Robotics_Bootcamp_101.jpg"
+    },
+    {
+      "title": "Volunteer, VLSITHON 2.0 - Battle of Analog & RTL Engineers",
+      "issuer": "Ulkasemi Pvt. Limited & IEEE",
+      "year": "2024",
+      "category": "Organizational Recognition",
+      "img": "assets/certificates/2024_VLSITHON_2_0_Volunteer.jpg"
+    },
+    {
+      "title": "Organizer, OSCILLON",
+      "issuer": "IEEE AUST Student Branch",
+      "year": "2025",
+      "category": "Organizational Recognition",
+      "img": "assets/certificates/2025_OSCILLON_Organizer.jpg"
+    },
+    {
+      "title": "Organizer, INNOVENTURE 25",
+      "issuer": "AUST Innovation & Design Club",
+      "year": "2025",
+      "category": "Organizational Recognition",
+      "img": "assets/certificates/2025_INNOVENTURE_25_Organizer.jpg"
+    },
+    {
+      "title": "Organizer, MINDSPARKS 24",
+      "issuer": "AUST Innovation & Design Club",
+      "year": "2024",
+      "category": "Organizational Recognition",
+      "img": "assets/certificates/2024_MINDSPARKS24_Organizer.jpg"
+    },
+    {
+      "title": "Organizer, MINDSPARK'26",
+      "issuer": "AUST Innovation & Design Club",
+      "year": "2026",
+      "category": "Organizational Recognition",
+      "img": "assets/certificates/2026_MINDSPARKS26_Organizer.jpg"
+    },
+    {
+      "title": "Junior Executive, MINDSPARKS23",
+      "issuer": "AUST Innovation & Design Club",
+      "year": "2023",
+      "category": "Organizational Recognition",
+      "img": "assets/certificates/2023_MINDSPARKS23_Junior_Executive.jpg"
+    },
+    {
+      "title": "Organizer, CONNECT 1.0",
+      "issuer": "AUST Innovation & Design Club",
+      "year": "",
+      "category": "Organizational Recognition",
+      "img": "assets/certificates/CONNECT_1_0_Organizer.jpg"
+    },
+    {
+      "title": "Project Showcase, ARC 2.0",
+      "issuer": "AUST Robotics Club",
+      "year": "",
+      "category": "Competition Achievements",
+      "img": "assets/certificates/ARC_2_0_Project_Showcase.jpg"
+    }
+  ],
+  "footer": {
+    "note": "Open to research collaborations and engineering roles in semiconductors, VLSI, embedded control and AI-assisted hardware design.",
+    "credit": "Built as a static site and hosted on GitHub Pages."
+  }
+}
