@@ -306,7 +306,16 @@
         "Ran outreach campaigns and wrote technical content for 10+ robotics education programmes, putting engineering material into plain language.",
         "Coordinated 15+ partner institutions and produced campaign visuals and video in-house."
       ],
-      "images": []
+            "images": [
+        {
+          "src": "assets/images/experience/banglay-robotics-event.jpg",
+          "caption": "With the Banglay Robotics team at a programme event"
+        },
+        {
+          "src": "assets/images/experience/banglay-robotics-id-card.jpg",
+          "caption": "Banglay Robotics intern ID card"
+        }
+      ]
     },
     {
       "org": "PRAN-RFL Proton Mobile Manufacturing Plant, RFL Electronics Ltd.",
